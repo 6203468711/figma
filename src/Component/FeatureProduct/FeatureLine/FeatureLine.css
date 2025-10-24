@@ -1,0 +1,21 @@
+.section-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 50px 7%;
+  padding-top: 10px;
+}
+
+.section-title .line {
+  flex-grow: 4;
+  height: 2px;
+  width: 380px;
+  background-color: #f8cdda; /* light pink */
+  opacity: 0.8;
+}
+
+.section-title h3 {
+  margin: 0 20px; /* 👈 Adjust this for left and right margin */
+  font-weight: 600;
+  font-size: 24px;
+}

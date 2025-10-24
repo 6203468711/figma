@@ -1,0 +1,22 @@
+/* src/components/Marquee.css */
+.marquee {
+  overflow: hidden;
+  position: relative;
+  height: 40px;
+}
+
+.marquee-text {
+  display: inline-block;
+  white-space: nowrap;
+  position: absolute;
+  animation: scroll-left 10s linear infinite;
+}
+
+@keyframes scroll-left {
+  0% {
+    left: 100%;
+  }
+  100% {
+    left: -100%;
+  }
+}

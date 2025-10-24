@@ -1,0 +1,30 @@
+.subscribe-wrapper {
+  background: linear-gradient(90deg, #8b0b2b 0%, #770015 100%);
+  border-radius: 3px;
+  padding: 60px 30px;
+  margin: 40px auto;
+  width: 90%;
+}
+
+.subscribe-input {
+  background-color: rgba(255, 255, 255, 0.2);
+  border: none;
+  padding: 12px 20px;
+  color: white;
+}
+
+.subscribe-input::placeholder {
+  color: #f8dada;
+}
+
+.subscribe-btn {
+  background-color: white;
+  color: #770015;
+  font-weight: 600;
+  padding: 12px 25px;
+  border: none;
+}
+
+.subscribe-btn:hover {
+  background-color: #fcfc;
+}

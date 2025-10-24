@@ -1,0 +1,17 @@
+.marquee-container {
+  background: #1f1f1f;
+  padding: 10px 10px;
+  overflow: hidden;
+  white-space: nowrap;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  height: 48px;
+}
+
+.marquee {
+  display: inline-block;
+  font-size: 16px;
+  font-weight: bold;
+  color: white;
+  text-transform: uppercase;
+  animation: marquee-scroll 20s linear infinite;
+}
